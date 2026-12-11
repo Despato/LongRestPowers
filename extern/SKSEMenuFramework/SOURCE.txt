@@ -1,0 +1,1 @@
+SKSE Menu Framework 3 API header, from https://github.com/QTR-Modding/SKSE-Menu-Framework-3-API (commit 1dcb70179076aae4ab626f43c5baab2735ca5877). License: LGPL-2.1, see LICENSE.
